@@ -1,3 +1,9 @@
+# Latest continuation — 2026-11-30
+
+**Muse / next agent: read [the November 30 session handoff](development/EKPO_SESSION_HANDOFF_MUSE_2026-11-30.md) before beginning new work.** The creator has reopened the artistic audit and established a deeper family/grief engine. Start the emotional causality pass at Sequence 1. All 26 screenplay sequences remain unchanged; proposed revisions and additional audit findings are open, not approved page edits or promoted canon. Preserve draft PR #4; no merge. The August session below is preserved as historical baseline, not the current audit verdict.
+
+---
+
 # EKPO SESSION / CONTINUATION STATE
 
 Date: 2026-08-24
